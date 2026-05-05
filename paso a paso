@@ -1,0 +1,6 @@
+## Como cree el mapa del castillo
+
+1. Cargue el tileset del castillo y configure el mapa que descargue de internet
+2. Fui haciendo el suelo, despues los edificios como las casas de alrededor y el castillo y fui poniendo pozos y mas figuras para que pareciera mas un castillo y como una aldea medieval
+3. Revise que todo se pareciera mas o menos al castillo de el bierzo en la epoca medieval y que se pudiera distinguir como tal
+4. Y al final exporte el archivo .json y guarde el .tmx el .tsx y el .png
